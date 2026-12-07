@@ -123,6 +123,28 @@
     .social-links { display: flex; justify-content: center; gap: 18px; }
     .social-icon { color: var(--text-muted); font-size: 18px; text-decoration: none; }
   </style>
+<style>
+  body { padding-top: 128px !important; }
+  .nansolix-banner {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(6, 78, 59, 0.22));
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    border-radius: 16px;
+    padding: 15px 18px;
+    margin: 18px 0 22px 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(8px);
+  }
+  .badge-coming {
+    background: rgba(168, 85, 247, 0.16);
+    color: #c084fc;
+    border: 1px solid rgba(168, 85, 247, 0.35);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 8px;
+    letter-spacing: 0.4px;
+  }
+</style>
 </head>
 <body>
   <div class="container">
@@ -146,7 +168,7 @@
 </div>
 <div class="filter-nav">
       <button class="filter-btn active" onclick="filterCategory('all', this)">Semua</button>
-      <button class="filter-btn" onclick="filterCategory('game', this)">Game</button>
+      <button class="filter-btn" onclick="filterCategory('ai', this)">AI &amp; Otomasi</button>
       <button class="filter-btn" onclick="filterCategory('business', this)">Aplikasi Bisnis</button>
       <button class="filter-btn" onclick="filterCategory('utility', this)">Utilitas</button>
     </div>
@@ -180,7 +202,29 @@
       </div>
     </div>
 
-    <footer>
+    
+        <div class="app-card" data-category="ai" style="background: rgba(30, 41, 59, 0.65); border: 1px solid rgba(168, 85, 247, 0.25); border-radius: 18px; padding: 20px; margin-bottom: 18px;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px;">
+            <div style="display: flex; gap: 14px; align-items: center;">
+              <div style="width: 48px; height: 48px; border-radius: 14px; background: linear-gradient(135deg, rgba(168, 85, 247, 0.22), rgba(59, 130, 246, 0.22)); border: 1px solid rgba(168, 85, 247, 0.35); display: flex; align-items: center; justify-content: center; font-size: 22px;">
+                🤖
+              </div>
+              <div>
+                <h3 class="app-title" style="margin: 0 0 4px 0; font-size: 17px; color: #f8fafc;">Nansolix AI Auto-Reply</h3>
+                <div style="font-size: 12px; color: #94a3b8;">AI &amp; Otomasi • v1.0 • Segera Rilis</div>
+              </div>
+            </div>
+            <span class="badge-coming">SEGERA RILIS</span>
+          </div>
+          <p style="font-size: 13px; color: #cbd5e1; line-height: 1.55; margin: 0 0 16px 0;">
+            Asisten balas pesan WhatsApp otomatis berbasis AI &amp; balasan cepat offline dengan pengaturan persona kustom dan filter grup.
+          </p>
+          <a href="https://whatsapp.com/channel/0029Vb7862S545uv28c61y1R" target="_blank" style="display: block; text-align: center; background: rgba(168, 85, 247, 0.18); border: 1px solid rgba(168, 85, 247, 0.45); color: #e9d5ff; text-decoration: none; font-weight: 700; font-size: 13px; padding: 12px; border-radius: 12px;">
+            🔔 DAPATKAN NOTIF RILIS DI SALURAN
+          </a>
+        </div>
+
+<footer>
       <p class="footer-text">© 2026 <span>Nansolixpro</span> • Developer Nansolix</p>
       <div class="social-links">
         <a href="https://wa.me/6283189250465" class="social-icon" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
