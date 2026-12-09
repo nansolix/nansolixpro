@@ -122,7 +122,44 @@
     .footer-text span { color: var(--neon-blue); font-weight: 600; }
     .social-links { display: flex; justify-content: center; gap: 18px; }
     .social-icon { color: var(--text-muted); font-size: 18px; text-decoration: none; }
-  </style>
+  
+/* Enhanced Social & Website Links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+.social-links a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 42px !important;
+    border-radius: 12px !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+    border: 1px solid rgba(148, 163, 184, 0.25) !important;
+    color: #e2e8f0 !important;
+    font-size: 18px !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2) !important;
+}
+.social-links a:hover, .social-links a:active {
+    background: #2563eb !important;
+    border-color: #3b82f6 !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.45) !important;
+}
+.social-links a.web-highlight {
+    background: rgba(37, 99, 235, 0.18) !important;
+    border-color: rgba(59, 130, 246, 0.5) !important;
+    color: #60a5fa !important;
+}
+</style>
 <style>
   body { padding-top: 128px !important; }
   .nansolix-banner {
@@ -245,7 +282,7 @@
 <footer>
       <p class="footer-text">© 2026 <span>Nansolixpro</span> • Developer Nansolix</p>
       <div class="social-links">
-    <a href="https://nansolix.github.io/nansolixsite/" target="_blank" rel="noopener noreferrer" aria-label="Website NANSOLIX" title="Website Resmi NANSOLIX" style="color: #94a3b8; transition: color 0.2s; display: inline-flex; align-items: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></a>
+    <a href="https://nansolix.github.io/nansolixsite/" class="web-highlight" target="_blank" rel="noopener noreferrer" aria-label="Website NANSOLIX" title="Website Resmi NANSOLIX" style="color: #94a3b8; transition: color 0.2s; display: inline-flex; align-items: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></a>
         <a href="https://www.facebook.com/Nansfx" target="_blank" rel="noopener noreferrer" aria-label="Facebook Nansfx" title="Facebook" style="color: #94a3b8; transition: color 0.2s; display: inline-flex; align-items: center;">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
     </a>
